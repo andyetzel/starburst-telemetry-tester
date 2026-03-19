@@ -1,0 +1,22 @@
+# Pinned versions confirmed working on 2026-03-19
+# Python 3.10, WSL Ubuntu, OpenSSL 3.0.2
+#
+# To install: pip install -r requirements-lock.txt
+
+# Direct dependencies
+opentelemetry-api==1.40.0
+opentelemetry-sdk==1.40.0
+opentelemetry-exporter-otlp-proto-http==1.40.0
+
+# Transitive dependencies
+opentelemetry-semantic-conventions==0.61b0
+opentelemetry-exporter-otlp-proto-common==1.40.0
+opentelemetry-proto==1.40.0
+googleapis-common-protos==1.73.0
+protobuf==6.33.6
+requests==2.31.0
+urllib3==2.2.3
+charset-normalizer==3.4.0
+importlib-metadata==8.7.1
+typing-extensions==4.14.0
+zipp==3.23.0
